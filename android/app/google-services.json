@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414912225048",
+    "project_id": "smart-cashier-715a2",
+    "storage_bucket": "smart-cashier-715a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414912225048:android:fb1826df3071955ed5486d",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBELI3_xA_XCdJu88uGg5-G9vf-P8AM6p4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
