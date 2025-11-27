@@ -156,13 +156,43 @@ class _HomeScreenState extends State<HomeScreen> {
             },
           ),
           const Divider(),
-          ListTile(
+          ExpansionTile(
             leading: const Icon(Icons.settings),
             title: const Text('Pengaturan'),
-            onTap: () {
-              Navigator.pop(context); // Close drawer
-              // TODO: Navigate to settings
-            },
+            children: [
+              ListTile(
+                leading: const Icon(Icons.person),
+                title: const Text('Profil'),
+                onTap: () {
+                  Navigator.pop(context); // Close drawer
+                  // TODO: Navigate to profile
+                },
+              ),
+              ListTile(
+                leading: const Icon(Icons.store),
+                title: const Text('Toko'),
+                onTap: () {
+                  Navigator.pop(context); // Close drawer
+                  // TODO: Navigate to store settings
+                },
+              ),
+              ListTile(
+                leading: const Icon(Icons.storage),
+                title: const Text('Database'),
+                onTap: () {
+                  Navigator.pop(context); // Close drawer
+                  // TODO: Navigate to database settings
+                },
+              ),
+              ListTile(
+                leading: const Icon(Icons.star),
+                title: const Text('Beri Rating Aplikasi'),
+                onTap: () {
+                  Navigator.pop(context); // Close drawer
+                  // TODO: Navigate to app rating
+                },
+              ),
+            ],
           ),
           ListTile(
             leading: const Icon(Icons.logout),
